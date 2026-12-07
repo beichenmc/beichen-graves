@@ -1,0 +1,15 @@
+# beichen-graves — Timed death graves with safe placement, quick-loot/GUI, and zero idle overhead.
+commands = ["graves", "grave"]
+
+[command-permissions]
+"graves" = "graves.use"
+"grave" = "graves.use"
+
+[permissions]
+"graves.use" = "true"
+"graves.tp" = "op"
+"graves.admin" = "op"
+
+[limits]
+memory_mib = 32
+call_budget_ms = 25

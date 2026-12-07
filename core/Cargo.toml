@@ -1,0 +1,11 @@
+[package]
+name = "graves-core"
+description = "Pure-Rust death grave placement, spatial indexing, owner/public lock, expiry sweep, and YAML persistence for the BeichenMC Graves WASM plugin."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_yaml.workspace = true

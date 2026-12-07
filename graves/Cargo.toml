@@ -1,0 +1,16 @@
+[package]
+name = "graves"
+description = "Independent Rust/WASM timed death graves plugin for BeichenMC with safe placement, quick-loot/GUI looting, owner locks, and zero idle tick overhead."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+beichen-plugin-bindings.workspace = true
+beichen-plugin-fmt.workspace = true
+graves-core = { path = "../core" }
+parking_lot.workspace = true
