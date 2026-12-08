@@ -2,7 +2,7 @@
 
 Independent Rust/WASM timed death graves plugin for BeichenMC with safe placement, quick-loot and chest GUI looting, owner/public unlock timers, compass tracking, and zero idle tick overhead.
 
-Target runtime: **BeichenMC `v0.2.0-mc26.3`** (`beichenmc:plugin@0.14.0` WIT / `wasm32-wasip2`).
+Target runtime: **BeichenMC `v0.3.0-mc26.4`** (`beichenmc:plugin@0.14.0` WIT / `wasm32-wasip2`).
 
 ## Features
 
